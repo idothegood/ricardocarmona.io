@@ -250,6 +250,19 @@ details[open] .tog::after{transform:translate(-50%,-50%) rotate(0)}
 .row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
 .btn{font:500 1rem/1 var(--display);color:var(--on-accent);background:var(--band);border:0;padding:15px 22px;border-radius:99px;cursor:pointer;transition:transform .2s,background-color .2s}
 .btn:hover{background:var(--bone)}
+.cform{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;max-width:760px}
+.cform label{display:grid;gap:8px;font:500 .9rem/1.2 var(--display);color:var(--bone-2)}
+.cform label.full{grid-column:1/-1}
+.cform input,.cform textarea{font:inherit;font-size:1rem;color:var(--bone);background:transparent;border:2px solid var(--line);border-radius:14px;padding:14px 16px;width:100%}
+.cform textarea{min-height:140px;resize:vertical}
+.cform input:focus,.cform textarea:focus{outline:none;border-color:var(--accent)}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cform .send{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.cform .status{color:var(--bone-2);font-size:.95rem}
+.cform .status.err{color:var(--accent)}
+.cform .btn[disabled]{opacity:.6;cursor:wait}
+.contact .alt{color:var(--bone-2);font-size:.95rem}
+@media (max-width:640px){.cform{grid-template-columns:1fr}}
 footer{font:400 .8rem/1.5 var(--body);color:var(--bone-2);padding-bottom:32px}
 
 @media (prefers-reduced-motion:no-preference){
@@ -308,7 +321,7 @@ footer{font:400 .8rem/1.5 var(--body);color:var(--bone-2);padding-bottom:32px}
   .nums{grid-template-columns:1fr 1fr}
   .num{padding:24px 14px 24px 0}
   .num b{font-size:1.9rem}
-  .num:last-child{grid-column:1/-1}
+  .num:last-child:nth-child(odd){grid-column:1/-1}
   .num p{font-size:.92rem}
   .scale{max-width:150px}
   summary{grid-template-columns:44px minmax(0,1fr) 36px}
@@ -394,6 +407,7 @@ footer{font:400 .8rem/1.5 var(--body);color:var(--bone-2);padding-bottom:32px}
         <p><strong>Average review score</strong> on G2, Trustpilot and Clutch, out of 5.</p></div>
       <div class="num rv"><b><span>$</span><i data-to="100" data-dec="0">100</i>K+</b><p><strong>Added each quarter</strong>, up to $300K, by selling more to customers we already had.</p></div>
       <div class="num rv"><b><i data-to="150" data-dec="0">150</i><span>+</span></b><p><strong>People</strong> in the largest team I ran, around the clock.</p></div>
+      <div class="num rv"><b><i data-to="80" data-dec="0">80</i><span>+</span></b><p><strong>Client projects</strong> my team of 4 runs today at Kodara.</p></div>
     </div>
   </section>
 
@@ -406,6 +420,7 @@ footer{font:400 .8rem/1.5 var(--body);color:var(--bone-2);padding-bottom:32px}
     <div class="changes">
       <div class="change"><small>Kodara</small><p class="from">The whole build-and-launch process lived with the founder.</p><svg viewBox="0 0 44 20" aria-hidden="true"><line x1="2" y1="10" x2="36" y2="10" stroke="var(--ground)" stroke-width="3.5"/><path d="M30 3 L41 10 L30 17" fill="none" stroke="var(--ground)" stroke-width="3.5"/></svg><p class="to">Our team now owns delivery, from build through launch and support.</p></div>
       <div class="change"><small>Kodara</small><p class="from">Onboarding was manual, slow and depended on one person remembering everything.</p><svg viewBox="0 0 44 20" aria-hidden="true"><line x1="2" y1="10" x2="36" y2="10" stroke="var(--ground)" stroke-width="3.5"/><path d="M30 3 L41 10 L30 17" fill="none" stroke="var(--ground)" stroke-width="3.5"/></svg><p class="to">A repeatable, partly automated onboarding process the whole team can run.</p></div>
+      <div class="change"><small>Kodara</small><p class="from">No written Client Success process to train new people on.</p><svg viewBox="0 0 44 20" aria-hidden="true"><line x1="2" y1="10" x2="36" y2="10" stroke="var(--ground)" stroke-width="3.5"/><path d="M30 3 L41 10 L30 17" fill="none" stroke="var(--ground)" stroke-width="3.5"/></svg><p class="to">An 18-SOP playbook, a one-week training program and an AI coach. New hires work on real clients in their first week.</p></div>
       <div class="change"><small>Helpware</small><p class="from">Customer success mostly meant reacting to tickets and putting out fires.</p><svg viewBox="0 0 44 20" aria-hidden="true"><line x1="2" y1="10" x2="36" y2="10" stroke="var(--ground)" stroke-width="3.5"/><path d="M30 3 L41 10 L30 17" fill="none" stroke="var(--ground)" stroke-width="3.5"/></svg><p class="to">A practice built around account health: we saw risk coming, stepped in early, and turned healthy accounts into $100K–$300K of growth each quarter.</p></div>
       <div class="change"><small>Helpware</small><p class="from">No shared playbook for how customer success should work.</p><svg viewBox="0 0 44 20" aria-hidden="true"><line x1="2" y1="10" x2="36" y2="10" stroke="var(--ground)" stroke-width="3.5"/><path d="M30 3 L41 10 L30 17" fill="none" stroke="var(--ground)" stroke-width="3.5"/></svg><p class="to">The company's first customer success framework, co-built with the VP, with health scores and retention playbooks.</p></div>
       <div class="change"><small>Plan A Technologies</small><p class="from">Account managers and project managers stepping on each other.</p><svg viewBox="0 0 44 20" aria-hidden="true"><line x1="2" y1="10" x2="36" y2="10" stroke="var(--ground)" stroke-width="3.5"/><path d="M30 3 L41 10 L30 17" fill="none" stroke="var(--ground)" stroke-width="3.5"/></svg><p class="to">Written procedures for who owns what, and one clear path for clients to raise big issues.</p></div>
@@ -501,7 +516,7 @@ footer{font:400 .8rem/1.5 var(--body);color:var(--bone-2);padding-bottom:32px}
       <h2>When the goal needs a system, we build one.</h2>
       <p class="sub">Tools are a means, not the point. Here's what we've built and what we use.</p>
     </div>
-    <div class="tfeat rv"><div><span class="eyebrow">Built in-house</span><h3>Our team needed faster ways to deliver, so I built them.</h3><p>At Kodara I designed and shipped internal AI toolkits that people across the company use every day.</p></div><ul><li>Video editing studio</li><li>Marketing ops toolkit</li><li>Image studio</li><li>and more</li></ul></div><h3 class="tlabel">What we use</h3><div class="tgrid"><div class="tg rv"><h3>AI</h3><ul><li>Claude Code</li><li>ChatGPT</li><li>Gemini</li><li>Cursor</li><li>ElevenLabs</li><li>HeyGen</li><li>Descript</li><li>Prompt and agent design</li><li>AI agent testing (evals)</li></ul></div><div class="tg rv"><h3>Automation</h3><ul><li>n8n</li><li>Zapier</li><li>Make</li><li>Slack automations</li><li>Workflows</li><li>Onboarding automation</li><li>Transcript-to-draft flows</li><li>Lead routing</li></ul></div><div class="tg rv"><h3>Customer success and CRM</h3><ul><li>CRM setup</li><li>GoHighLevel</li><li>HubSpot</li><li>Salesforce</li><li>Gainsight</li><li>Zendesk</li><li>Intercom</li><li>Freshdesk</li><li>Pylon</li><li>Jira</li><li>Health scoring</li><li>Retention playbooks</li><li>SOPs</li><li>Escalation paths</li></ul></div><div class="tg rv"><h3>Growth and marketing</h3><ul><li>Funnel building</li><li>Sales funnels</li><li>Quiz and lead funnels</li><li>Email nurture</li><li>Offer design</li><li>Meta Ads</li><li>Marketing plans</li><li>Typeform</li><li>Canva</li><li>Stripe</li><li>Whop</li></ul></div><div class="tg rv"><h3>Ops and data</h3><ul><li>Notion</li><li>ClickUp</li><li>Google Workspace</li><li>Calendly</li><li>Loom</li><li>Fathom</li><li>Supabase</li><li>PostHog</li></ul></div></div>
+    <div class="tfeat rv"><div><span class="eyebrow">Built in-house</span><h3>Our team needed faster ways to deliver, so I built them.</h3><p>At Kodara I designed and shipped internal AI toolkits that people across the company use every day.</p></div><ul><li>Project tracker</li><li>Deliverables app</li><li>Video editing studio</li><li>Marketing ops toolkit</li><li>and more</li></ul></div><h3 class="tlabel">What we use</h3><div class="tgrid"><div class="tg rv"><h3>AI</h3><ul><li>Claude Code</li><li>ChatGPT</li><li>Gemini</li><li>Cursor</li><li>ElevenLabs</li><li>HeyGen</li><li>Descript</li><li>Prompt and agent design</li><li>AI agent testing (evals)</li></ul></div><div class="tg rv"><h3>Automation</h3><ul><li>n8n</li><li>Zapier</li><li>Make</li><li>Slack automations</li><li>Workflows</li><li>Onboarding automation</li><li>Transcript-to-draft flows</li><li>Lead routing</li></ul></div><div class="tg rv"><h3>Customer success and CRM</h3><ul><li>CRM setup</li><li>GoHighLevel</li><li>HubSpot</li><li>Salesforce</li><li>Gainsight</li><li>Zendesk</li><li>Intercom</li><li>Freshdesk</li><li>Pylon</li><li>Jira</li><li>Health scoring</li><li>Retention playbooks</li><li>SOPs</li><li>Escalation paths</li></ul></div><div class="tg rv"><h3>Growth and marketing</h3><ul><li>Funnel building</li><li>Sales funnels</li><li>Quiz and lead funnels</li><li>Email nurture</li><li>Offer design</li><li>Meta Ads</li><li>Marketing plans</li><li>Typeform</li><li>Canva</li><li>Stripe</li><li>Whop</li></ul></div><div class="tg rv"><h3>Ops and data</h3><ul><li>Notion</li><li>ClickUp</li><li>Google Workspace</li><li>Calendly</li><li>Loom</li><li>Fathom</li><li>Supabase</li><li>PostHog</li></ul></div></div>
     <p class="edu">B.Sc. in Computer Engineering, UNIVES, 2020.</p>
   </section>
 </main>
@@ -510,6 +525,18 @@ footer{font:400 .8rem/1.5 var(--body);color:var(--bone-2);padding-bottom:32px}
   <section class="contact neb" id="contact">
     <span class="eyebrow">Get in touch</span>
     <h2>Let's <em>talk</em>.</h2>
+    <form class="cform" id="cform" novalidate>
+      <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY">
+      <input type="hidden" name="subject" value="New message from ricardocarmona.io">
+      <input type="hidden" name="from_name" value="ricardocarmona.io">
+      <label class="hp" aria-hidden="true">Leave this empty<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+      <label>Name<input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required maxlength="200"></label>
+      <label class="full"><span>Company (optional)</span><input type="text" name="company" autocomplete="organization" maxlength="160"></label>
+      <label class="full">Message<textarea name="message" required maxlength="5000"></textarea></label>
+      <div class="send"><button type="submit" class="btn">Send message</button><span class="status" id="cstatus" role="status" aria-live="polite"></span></div>
+    </form>
+    <p class="alt">Prefer email? Write to me directly:</p>
     <span class="mail" id="email">ricardo.carmonarodarte@gmail.com</span>
     <div class="row">
       <button type="button" class="btn" id="copy">Copy email</button>
@@ -527,7 +554,7 @@ footer{font:400 .8rem/1.5 var(--body);color:var(--bone-2);padding-bottom:32px}
       <a href="https://linkedin.com/in/ricardocarmonarodarte" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://instagram.com/idothegood" target="_blank" rel="noopener">Instagram</a>
     </nav>
-    <small class="fcopy">© 2026 Ricardo Carmona</small>
+    <small class="fcopy">© <span id="yr">2026</span> Ricardo Carmona</small>
   </footer>
 </main>
 
@@ -601,12 +628,33 @@ footer{font:400 .8rem/1.5 var(--body);color:var(--bone-2);padding-bottom:32px}
     });
   });
 })();
+document.getElementById('yr').textContent=new Date().getFullYear();
 const b=document.getElementById('copy');
 b.addEventListener('click',()=>{
   const el=document.getElementById('email');
   const sel=()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Ctrl+C'};
   try{navigator.clipboard.writeText(el.textContent).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy email',1600)},sel)}catch(e){sel()}
 });
+(function(){
+  const f=document.getElementById('cform'),st=document.getElementById('cstatus'),btn=f.querySelector('button[type=submit]');
+  const say=(t,err)=>{st.textContent=t;st.classList.toggle('err',!!err)};
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const d=new FormData(f);
+    if(d.get('botcheck'))return;
+    const email=String(d.get('email')||'').trim();
+    if(!String(d.get('name')||'').trim()||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||!String(d.get('message')||'').trim()){say('Please add your name, a valid email and a message.',true);return}
+    d.set('replyto',email);
+    btn.disabled=true;say('Sending…');
+    try{
+      const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:d});
+      const j=await r.json().catch(()=>({}));
+      if(r.ok&&j.success){f.reset();say("Thanks, it's on its way. I'll reply soon.")}
+      else throw new Error(j.message||'failed');
+    }catch(err){say("That didn't go through. Please email me directly below.",true)}
+    finally{btn.disabled=false}
+  });
+})();
 </script>
 
 <style>
